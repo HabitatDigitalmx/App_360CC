@@ -1,0 +1,35 @@
+# --- Spec Kit / Agent ---
+# Agent folder may store credentials/auth tokens; ignore sensitive parts
+.claude/settings.local.json
+.specify/.cache/
+
+# --- OS / Editor ---
+desktop.ini
+Thumbs.db
+.DS_Store
+*.swp
+.idea/
+.vscode/*
+!.vscode/extensions.json
+!.vscode/settings.json
+
+# --- Logs / temp ---
+*.log
+tmp/
+temp/
+
+# --- Dependencias (app/) ---
+node_modules/
+dist/
+build/
+.next/
+out/
+coverage/
+
+# --- Python ---
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.env
+.env.local
